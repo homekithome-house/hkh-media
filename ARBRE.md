@@ -11,6 +11,7 @@ Media/
 ├── README.md PERIMETRE.md RESTE-A-FAIRE.md INBOX.md ARBRE.md   pilotage
 ├── .gitignore                                                  admis à la racine
 ├── posts/AAAA-MM/NNN-<slug>/   image-N.jpg, vue-NN.jpg et .mp4 : un dossier par publication, noms imposés par le script de publication
+├── reels/essai-<slug>/          réel d'essai tiré d'un carrousel (mp4)
 └── _archive/AAAA/              avec README (rien archivé à ce jour)
 ```
 
@@ -20,6 +21,7 @@ Media/
 | `./` | pilotage seulement | pilotage | | motifs outil admis : `.gitignore` |
 | `posts/` | visuels publiés, un dossier par publication ; le chemin est l'URL raw publique, donc jamais renommé ni déplacé | outil | | outil de publication et publications planifiées (dépôt privé ; liste tenue hors de ce dépôt public, `_claude-central/plans/_pieces/2026-11-14-tri-suite/dossier-5b-media-table.md`) |
 | `stories/` | stories du jour (reprises du feed), un dossier par jour ; URL raw publique, retirées du dépôt au-delà de 2 jours | outil | | `HKH/Marketing/outils/stories/reprise_du_jour.py` (`GARDE_DEPOT_JOURS`), `publier-story.py` ; déclaré au rangement du 12/12 |
+| `reels/` | réels d'essai tirés d'un carrousel publié, un dossier par réel ; URL publique figée sur un commit, jamais renommée | outil | | `HKH/Marketing/outils/reel-carrousel/carrousel_en_reel.py`, `publier-reel.py --essai` ; déclaré le 14/12 |
 | `_archive/AAAA/` | mort, avec README | outil | | |
 
 ## 4. Les états
