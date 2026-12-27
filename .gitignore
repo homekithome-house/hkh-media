@@ -1,3 +1,5 @@
 .DS_Store
 *.psd
 *.tif
+# lien local vers le rendu de pleine qualité, déposé chez Zernio pour TikTok (publier-reel.py)
+*_maitre.mp4
